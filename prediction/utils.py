@@ -10,7 +10,7 @@ def normalize_station_name(value: object) -> str:
 
     Die Funktion reduziert Schreibvarianten, Umlaute, Sonderzeichen und
     numerische Suffixe auf eine kompakte ASCII-Darstellung. Dadurch können
-    Haltestellen in unterschiedlichen Datenquellen zuverlässig zusammengeführt
+    Haltestellen aus unterschiedlichen Datenquellen zuverlässig zusammengeführt
     werden, auch wenn die Originalschreibweise leicht abweicht.
 
     Parameter:

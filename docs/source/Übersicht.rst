@@ -85,18 +85,26 @@ Die Aufgaben innerhalb des Projekts sind wie folgt verteilt:
 
    Da alle Teilnehmer über verschieden Wissenstände verfügen wurden Aufgaben unterschiedlich gewichtet verteilt.
 
+   Die Aufgaben wurden alle als Gruppe erledigt, von der Ideen suche bis zur Programmierung.
+
    Kevin
       - Terminorganisation in der Gruppe 
       - Theorie Recherche
       - Aufsetzen Read the Docs
    
    Simon
-      - Verantwortlicher Programmieren, Datembeschaffung, Datenaufarbeitung
+      - Haputverantwortlicher Programmieren, Datembeschaffung, Datenaufarbeitung nach Teamabsprache 
 
    Welf
       - Codedokumentation jeglicher vorhandener codes
-      - Recherche Theorie 
+      - Theorie Recherche um Praktische Anwendung zu vermitteln und selber zu Implementieren 
       - Überarbeiten Read The Docs
+
+   Logik:
+   - Wie das Programm aufgebaut und dargsetellt werden sollte wurde in der Gruppe zusammen entschieden.
+   - Entscheidung welche ML-modellen verwendet und wie sie eingebaut wurden, wurde von der gruppe zusammen entschieden.
+   - Darstellungsformen wurden durch gruppenwahl entschieden.
+
 
 - Ordner
    - prediction:
@@ -113,9 +121,9 @@ Die Aufgaben innerhalb des Projekts sind wie folgt verteilt:
 
 
    - wvv_dashboard: 
-      - app: Simon
-      - kpis: Simon
-      - service_policy: Welf/Simon
+      - app: Simon, Welf, Kevin
+      - kpis: Welf
+      - service_policy: Welf
       - timetable: Simon
       - widgets: Simon
 
@@ -128,7 +136,7 @@ Codeideen welche verworfen wurden.
       - gradient_boosting: Kevin
       - kpi_definitions: Welf
       - kpi_repository: Welf
-      - simulation: Kevin / code funktions check Welf
+      - simulation: Kevin, Welf
 
 Anfangschecks der Daten
    - Analyse: Kevin, Welf

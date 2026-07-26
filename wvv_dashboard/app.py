@@ -296,8 +296,6 @@ class TransitDataRepository:
         erweitert die reinen Nachfrage- und Fahrplandaten um externe Einflussfaktoren,
         die für Interpretation, Visualisierung und spätere Modellierung relevant sind.
 
-        
-
         Rückgabewerte:
             pd.DataFrame: Tagesbezogene Kontexttabelle mit Datumsspalte und
             zusätzlichen binären bzw. aggregierten Merkmalen.
@@ -404,8 +402,6 @@ class TransitDataRepository:
         event_id berechnet, damit Events zeitabhängig auf der Karte angezeigt und
         eindeutig wiedererkannt werden können.
 
-        
-
         Rückgabewerte:
             pd.DataFrame: Bereinigte Eventtabelle mit räumlichen und zeitlichen
             Informationen.
@@ -473,8 +469,6 @@ class TransitDataRepository:
         Repository spätere Datenabfragen effizient auf die relevanten Dateien
         einschränken.
 
-        
-
         Rückgabewerte:
             dict[int, list[LineFile]]: Abbildung von Liniennummern auf die zugehörigen
             Dateiobjekte.
@@ -510,8 +504,6 @@ class TransitDataRepository:
         Die Methode durchsucht den Dateindex und ermittelt frühestes und spätestes
         Datum über alle vorhandenen Dateien hinweg. Dieser Bereich dient unter
         anderem zur Initialisierung sinnvoller Standardfilter in der Oberfläche.
-
-        
 
         Rückgabewerte:
             tuple[date, date]: Tupel aus Mindest- und Höchstdatum der verfügbaren
@@ -10014,7 +10006,7 @@ def run() -> None:
         """
         Startet die Anwendung mit initialisiertem Datenrepository und GUI.
 
-        Die Methode prüft zunächst das Vorhandensein des Datenverzeichnisses,
+        Die Funktion prüft zunächst das Vorhandensein des Datenverzeichnisses,
         erstellt anschließend das Repository sowie das Hauptfenster und startet die
         Tkinter-Ereignisschleife.
 
@@ -10026,7 +10018,7 @@ def run() -> None:
 
         Fehler/Sonderfälle:
             Existiert das konfigurierte Datenverzeichnis nicht, wird ein
-            `FileNotFoundError` ausgelöst.
+            ``FileNotFoundError`` ausgelöst.
 
         Projektkontext:
             Die Methode bildet den formalen Einstiegspunkt der Anwendung und koppelt

@@ -256,7 +256,9 @@ class GraphMessagePassingRegressor:
 
         Die Suchreihenfolge folgt einer abgestuften Fallback-Logik: zunächst
         exaktes Profil mit Stunde und Wochentag, dann nur Stunde, dann das
-        allgemeine Haltestellenprofil und zuletzt der globale Mittelwert.
+        allgemeine Haltestellenprofil und zuletzt der globale Mittelwert. Die
+        Methode verwendet dabei ausschließlich die bereits im Modell
+        gespeicherten historischen Profile.
 
         Parameter:
             line (int): Liniennummer.
@@ -308,8 +310,8 @@ class GraphMessagePassingRegressor:
         Für jede Zeile wird zunächst das eigene historische Profil der
         Haltestelle bestimmt. Anschließend werden – sofern vorhanden –
         Vorhersagewerte benachbarter Haltestellen derselben Linie einbezogen.
-        Die Kombination folgt der im Projekt beschriebenen Gewichtung von
-        0.72 für den Eigenwert und 0.28 für den Mittelwert der Nachbarn.
+        Die Kombination folgt einer festen Gewichtung von 0.72 für den
+        Eigenwert und 0.28 für den Mittelwert der Nachbarn.
 
         Parameter:
             frame (pd.DataFrame): Eingabedaten auf Haltestellen-Stunden-Ebene.

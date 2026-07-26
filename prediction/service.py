@@ -40,8 +40,9 @@ class DemandPredictionService:
     Die Klasse bündelt die gesamte Prognoselogik des Projekts. Sie verbindet
     die Datenaufbereitung mit zwei Modellkomponenten – einem Random-Forest-
     Regressor und einem graphbasierten Regressor – und kombiniert beide zu
-    einem gewichteten Ensemble. Zusätzlich erzeugt sie aus Vorhersagen
-    operative Ableitungen wie einen adaptiven Fahrplan.
+    einem gewichteten Ensemble. Aus den Vorhersagen werden darüber hinaus
+    Metriken, Prognosedaten und eine adaptive Fahrplanempfehlung abgeleitet,
+    die von GUI und Trainingsskripten verwendet werden.
 
     Parameter:
         repo (Any): Datenrepository des Projekts mit Zugriff auf Rohdaten und
@@ -58,15 +59,12 @@ class DemandPredictionService:
         Die Klasse ist der zentrale Service für die Prediction-Funktionalität
         und bildet die Brücke zwischen historischen Verkehrsdaten, ML-Modellen
         und operativer Entscheidungsunterstützung.
+
+    Hinweis:
+        Das Training stützt sich bevorzugt auf das bereinigte 2025-Archiv.
+        Über die GUI oder die Skripte können anschließend Prognosen für 2026
+        oder andere Zeitpunkte erzeugt werden.
     """
-
-    """Prediction orchestrator for RF + graph-light ensemble.
-
-
-    Training is intentionally based on the cleaned 2025 archive when available.
-    Predictions can then be requested for 2026 dates through the GUI.
-    """
-
 
     def __init__(self, repo: Any) -> None:
         """

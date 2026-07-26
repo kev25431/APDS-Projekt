@@ -18,10 +18,10 @@ und fachlich interpretierbaren Kennzahlen. Verglichen werden jeweils der bestehe
 WVV-Fahrplan und ein adaptiver, nachfrage- und kostenorientierter Fahrplanvorschlag.
 
 Projektkontext:
-    Die hier berechneten Kennzahlen werden in der GUI des WVV Adaptive Network Studio
-    genutzt, um die Auswirkungen adaptiver Fahrpläne nachvollziehbar zu bewerten. Die
+    Die hier berechneten Kennzahlen werden in der Desktop-GUI des Projekts genutzt,
+    um die Auswirkungen adaptiver Fahrpläne nachvollziehbar zu bewerten. Die
     Kennzahlen ergänzen die Nachfrageprognose und die Fahrplanableitung um eine
-    quantitative Entscheidungsperspektive für Seminararbeit, Entwicklung und fachliche
+    quantitative Entscheidungsperspektive für Entwicklung, Analyse und fachliche
     Stakeholder.
 """
 

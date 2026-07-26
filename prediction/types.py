@@ -12,8 +12,8 @@ class PredictionResult:
     Standardisierter Rückgabewert für Vorhersage- und Trainingsoperationen.
 
     Die Klasse kapselt tabellarische Vorhersagen, Qualitätsmetriken,
-    Ensemble-Gewichte, Statusmeldungen sowie optional einen bereits aus
-    der Nachfrageprognose abgeleiteten adaptiven Stundenfahrplan.
+    Ensemble-Gewichte, Statusmeldungen sowie optional einen aus der
+    Nachfrageprognose abgeleiteten adaptiven Stundenfahrplan.
 
     Parameter:
         predictions (pd.DataFrame): Tabelle mit modellierten Vorhersagen,

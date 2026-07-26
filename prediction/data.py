@@ -220,8 +220,8 @@ class TrainingDataLoader:
 
         Mehrere Linien-Dateien werden zusammengeführt, auf das Jahr 2025
         eingeschränkt, typisiert und um normalisierte Haltestellenschlüssel
-        ergänzt. Zudem werden Event- und Konzertstunden harmonisiert und
-        Dubletten entfernt.
+        ergänzt. Zudem werden Event- und Konzertstunden harmonisiert, wenn die
+        entsprechenden Spalten vorhanden sind; Dubletten werden entfernt.
 
         Parameter:
             lines (list[int]): Gewünschte Liniennummern.

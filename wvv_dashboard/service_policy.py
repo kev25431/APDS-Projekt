@@ -128,8 +128,10 @@ def is_peak_hour(hour: int | float | None) -> bool:
     Prüft, ob eine Stunde als Hauptverkehrszeit behandelt wird.
 
     Als Peak gelten hier die morgendlichen und nachmittäglichen
-    Verkehrsspitzen. Die Einordnung beeinflusst insbesondere strengere
-    Taktgrenzen innerhalb der adaptiven Angebotslogik.
+    Verkehrsspitzen. Zusätzlich wird eine Stunde als Peak behandelt, wenn
+    die Nachfrage den Komfortauslastungswert deutlich übersteigt; das ist
+    in der eigentlichen Heuristik der Funktion ``constrained_adaptive_runs``
+    umgesetzt.
 
     Parameter:
         hour (int | float | None): Zu prüfende Stunde.
